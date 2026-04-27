@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Documentation - F1 Visualization</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>F1 Constructor Dominance - Documentation</h1>
+
+  <nav>
+    <a href="index.html">Visualization</a> |
+    <a href="documentation.html">Documentation</a>
+  </nav>
+
+  <!-- DESIGN PROCESS -->
+  <section>
+    <h2>Design Process</h2>
+    <p>
+    The initial idea behind this particular project was fairly simple, how has domination in Formula 1 
+    evolved with time? In order to find the answer, I worked with a Formula 1 dataset from Kaggle and 
+    used files like standings of constructors, constructors, and races. I then merged them into one 
+    comprehensive database connecting all these entities by year and various statistics like number of 
+    points scored, wins, and places on the podium.
+    </p>
+
+    <p>
+    One of the problems that came up almost immediately was the amount of data in question. 
+    The dataset had the entire history of Formula 1, so it seemed natural to encounter a 
+    lot of both teams and years, which made it quite impossible to plot anything at all without 
+    running into too many intersections of lines and teams appearing only for a short period of time.
+    </p>  
+
+    <p>
+    To enhance the clarity of the visualization, I decided to narrow down the scope of the data by
+    considering only the recent period of Formula 1 races. Thus, I filtered the data for years from 2000 to now. 
+    Additionally, I concentrated on the most successful teams, as they always earned points in the race. 
+    This decision had a considerable effect since it became easy to observe dominant teams and long-lasting 
+    trends in their performances.
+    </p>
+
+    <p>
+    At the first stage, I brainstormed possible ways to represent the data. In particular, 
+    I thought about using a bar chart or a scatter plot. Although such charts can demonstrate 
+    how two values compare, they are not efficient when illustrating changes over time. 
+    Since it was important to emphasize transformations in the results, I decided to use a line chart.
+    </p>
+
+    <!-- Add your sketches here -->
+    <img src="images/Graph.jpg" width="400">
+  </section>
+
+  <!-- DESIGN RATIONALE -->
+  <section>
+    <h2>Design Rationale</h2>
+    <p>
+        The graph that I used is a multilined graph with each line representing points
+        of Formula 1 constructor teams through time. The reason for choosing this kind of 
+        visualization is the effectiveness of using the line charts with data related to time changes. 
+        Users can clearly track points changes and see how constructors perform.
+        One more feature of the graph is using colors. Every team receives a different color 
+        that allows identifying the team in comparison with other constructors. 
+        These bright colors not only highlight each team against the dark background but also 
+        correspond to the energetic image of Formula 1 competitions.
+    </p>
+
+    <p>
+        In order to create interactive data, I added a clickable legend with team names. 
+        By clicking on a specific name, it shows only one constructor, and hide other points. 
+        Thus, it is much easier to trace specific points changes without any distraction caused 
+        by the other teams' data.
+        The implementation of tool tips allows the user to display relevant information by hovering 
+        over a point. Rather than cluttering the graph with labels, the tool tip will reveal the name 
+        of the team, the year, and the amount of points earned during that year.
+    </p>
+
+    <p>
+        The design of the graph itself is straightforward and intuitive, time flows horizontally from 
+        left to right, and performance is depicted vertically using the number of points. The legend 
+        is positioned off to the side, not interrupting any data. A dark background with brightly colored
+        lines helps enhance contrast, and I used a checkered pattern to convey the theme of the race series of Formula One.
+    </p>
+  </section>
+
+  <!-- FINDINGS -->
+  <section>
+    <h2>Findings & Insights</h2>
+    <p>
+        With the help of the visualization, it became possible to investigate how the dominance of Formula 1 
+        has changed through time and detect evident patterns for various periods. It shows that a single
+        team doesn’t have dominance for the whole period, it changes between the teams. In the early 2000’s 
+        Ferrari dominated Formula 1. Further into 2010’s, the team that dominated the Formula 1 championships 
+        was Mercedes-AMG Petronas Formula One Team.
+    </p>
+
+    <p>
+        The interactivity of the visualization played an important role in the identification of these trends.
+        The ability to click on each team in the legend enabled me to focus on the performance of this team alone
+        and thus identify the periods during which they were at their best. Additionally, the use of the hovering 
+        function made it easy to obtain the specific numbers for certain data points and thus make more informed 
+        comparisons between seasons.
+        In general, the visualization presents the idea that the world of Formula 1 operates on the basis of eras,
+        when certain teams dominate in terms of performance for several years until they are finally overtaken by other teams.
+    </p>
+
+    <!-- Add screenshots -->
+    <img src="images/F1vis.png" width="500">
+  </section>
+
+  <!-- VIDEO -->
+  <section>
+    <h2>Demo Video</h2>
+    <p>Watch a short walkthrough of the visualization:</p>
+
+    <iframe width="560" height="315"
+      src="https://www.youtube.com/embed/Mxfg9eVS5os"
+      title="YouTube video"
+      frameborder="0"
+      allowfullscreen>
+    </iframe>
+  </section>
+
+</body>
+</html>

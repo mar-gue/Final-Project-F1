@@ -1,0 +1,179 @@
+
+/* =========================
+   GLOBAL LAYOUT
+========================= */
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: #0a0a0a !important;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  height: 100%;
+}
+
+/* =========================
+   F1 STRIPE HEADER
+   (always visible above SVG)
+========================= */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 6px;
+  width: 100%;
+  z-index: 10;
+  pointer-events: none;
+
+  background: repeating-linear-gradient(
+    90deg,
+    #e10600 0px,
+    #e10600 25px,
+    #ffffff 25px,
+    #ffffff 50px
+  );
+}
+
+/* =========================
+   TITLE
+========================= */
+h1 {
+  color: #e10600;
+  margin-top: 25px;
+  letter-spacing: 2px;
+}
+
+/* =========================
+   NAVIGATION
+========================= */
+nav {
+  margin: 15px 0;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #333;
+}
+
+nav a {
+  color: #e10600;
+  text-decoration: none;
+  margin: 0 10px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* =========================
+   SVG CONTAINER
+========================= */
+svg {
+  display: block;
+  margin: 20px auto;
+  background: transparent !important;
+  position: relative;
+  z-index: 1;
+}
+
+/* =========================
+   AXES
+========================= */
+.axis path,
+.axis line {
+  stroke: #888;
+}
+
+.tick text {
+  fill: #ccc;
+  font-size: 12px;
+}
+
+/* =========================
+   LINES
+========================= */
+.team-line {
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.team-line:hover {
+  stroke-width: 4 !important;
+  filter: drop-shadow(0px 0px 6px currentColor);
+}
+
+/* =========================
+   POINTS
+========================= */
+circle {
+  transition: transform 0.2s ease, stroke 0.2s ease;
+}
+
+circle:hover {
+  transform: scale(1.8);
+  stroke: white;
+  stroke-width: 1;
+}
+
+/* =========================
+   LEGEND
+========================= */
+.legend text {
+  fill: white;
+  font-size: 12px;
+}
+
+.legend rect {
+  stroke: #fff;
+  stroke-width: 0.5;
+}
+
+/* =========================
+   TOOLTIP
+========================= */
+.tooltip {
+  position: absolute;
+  background: #000;
+  color: #fff;
+  padding: 6px;
+  border: 1px solid #fff;
+  border-radius: 4px;
+  pointer-events: none;
+  opacity: 0;
+  font-size: 12px;
+  font-family: monospace;
+  box-shadow: 0 0 10px rgba(255,255,255,0.2);
+
+  z-index: 100; /* ADD THIS */
+}
+/* =========================
+   DOCUMENTATION PAGE
+========================= */
+section {
+  width: 70%;
+  margin: 40px auto;
+  text-align: left;
+  line-height: 1.6;
+}
+
+section h2 {
+  color: #e10600;
+  margin-bottom: 10px;
+}
+
+/* =========================
+   IMAGES
+========================= */
+img {
+  margin: 10px 0;
+  border: 1px solid #333;
+  max-width: 100%;
+}
+
+/* =========================
+   VIDEO
+========================= */
+iframe {
+  margin-top: 20px;
+  border: none;
+}
+
